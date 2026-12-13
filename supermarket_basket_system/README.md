@@ -26,10 +26,14 @@ versions, platform, seeds and settings it used in `outputs/exports/summary.json`
 `sqlite3`, `logging`, `configparser` and `unittest` come with Python, so there is nothing to install for those.
 
 ```bash
-cd supermarket_basket_system
+git clone https://github.com/manojs2k00/PAI---Individual-assessment.git
+cd PAI---Individual-assessment/supermarket_basket_system
 python -m venv .venv && source .venv/bin/activate      # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
+
+If you have the submitted zip instead of the GitHub copy, skip the `git clone` line and start with
+`cd supermarket_basket_system`.
 
 ## 2. Running it
 
