@@ -1,0 +1,398 @@
+{
+  "overview": {
+    "total_records_units": 38765,
+    "basket_lines": 38006,
+    "unique_members": 3898,
+    "unique_items": 167,
+    "baskets": 14963,
+    "first_date": "2014-01-01",
+    "last_date": "2015-12-30",
+    "avg_distinct_items_per_basket": 2.54,
+    "avg_units_per_basket": 2.591,
+    "avg_baskets_per_member": 3.839
+  },
+  "cleaning": {
+    "rows_loaded": 38765,
+    "rows_missing_value": 0,
+    "rows_invalid_member": 0,
+    "rows_invalid_date": 0,
+    "rows_out_of_range_date": 0,
+    "rows_item_whitespace_fixed": 440,
+    "rows_item_case_fixed": 383,
+    "distinct_items_before": 167,
+    "distinct_items_after": 167,
+    "rows_item_name_changed": 823,
+    "item_name_changes": [
+      [
+        "Instant food products",
+        "instant food products",
+        60
+      ],
+      [
+        "UHT-milk",
+        "uht-milk",
+        323
+      ],
+      [
+        "cream cheese ",
+        "cream cheese",
+        358
+      ],
+      [
+        "roll products ",
+        "roll products",
+        82
+      ]
+    ],
+    "duplicate_rows": 759,
+    "repeated_groups": 732,
+    "duplicate_policy": "quantity",
+    "clean_rows": 38765,
+    "basket_lines": 38006,
+    "baskets": 14963,
+    "members": 3898,
+    "total_units": 38765,
+    "date_min": "2014-01-01",
+    "date_max": "2015-12-30",
+    "near_duplicate_names": [],
+    "rows_rejected": 0
+  },
+  "basket_size": {
+    "mean_distinct_items": 2.54,
+    "median_distinct_items": 2.0,
+    "max_distinct_items": 10,
+    "std_distinct_items": 1.06,
+    "pct_single_item_baskets": 1.4,
+    "pct_baskets_5_plus_items": 5.0,
+    "mean_units": 2.59
+  },
+  "visit_gaps": {
+    "gaps_observed": 11065,
+    "mean_days": 131.3,
+    "median_days": 95.0,
+    "p25_days": 41.0,
+    "p75_days": 187.0,
+    "share_within_30_days_pct": 19.0
+  },
+  "top_items": [
+    {
+      "item_name": "whole milk",
+      "baskets": 2363,
+      "units": 2502,
+      "members": 1786,
+      "pct_of_baskets": 15.79
+    },
+    {
+      "item_name": "other vegetables",
+      "baskets": 1827,
+      "units": 1898,
+      "members": 1468,
+      "pct_of_baskets": 12.21
+    },
+    {
+      "item_name": "rolls/buns",
+      "baskets": 1646,
+      "units": 1716,
+      "members": 1363,
+      "pct_of_baskets": 11.0
+    },
+    {
+      "item_name": "soda",
+      "baskets": 1453,
+      "units": 1514,
+      "members": 1222,
+      "pct_of_baskets": 9.71
+    },
+    {
+      "item_name": "yogurt",
+      "baskets": 1285,
+      "units": 1334,
+      "members": 1103,
+      "pct_of_baskets": 8.59
+    }
+  ],
+  "least_items": [
+    {
+      "item_name": "kitchen utensil",
+      "baskets": 1,
+      "units": 1,
+      "members": 1,
+      "pct_of_baskets": 0.01
+    },
+    {
+      "item_name": "preservation products",
+      "baskets": 1,
+      "units": 1,
+      "members": 1,
+      "pct_of_baskets": 0.01
+    },
+    {
+      "item_name": "baby cosmetics",
+      "baskets": 3,
+      "units": 3,
+      "members": 3,
+      "pct_of_baskets": 0.02
+    },
+    {
+      "item_name": "bags",
+      "baskets": 4,
+      "units": 4,
+      "members": 4,
+      "pct_of_baskets": 0.03
+    },
+    {
+      "item_name": "frozen chicken",
+      "baskets": 5,
+      "units": 5,
+      "members": 5,
+      "pct_of_baskets": 0.03
+    }
+  ],
+  "top_members": [
+    {
+      "member_id": 3737,
+      "baskets": 11,
+      "units": 33,
+      "distinct_items": 24,
+      "first_purchase": "2014-01-03",
+      "last_purchase": "2015-12-12"
+    },
+    {
+      "member_id": 2271,
+      "baskets": 11,
+      "units": 31,
+      "distinct_items": 19,
+      "first_purchase": "2014-02-03",
+      "last_purchase": "2015-11-20"
+    },
+    {
+      "member_id": 1379,
+      "baskets": 11,
+      "units": 28,
+      "distinct_items": 26,
+      "first_purchase": "2014-02-27",
+      "last_purchase": "2015-07-13"
+    }
+  ],
+  "monthly": {
+    "baskets": {
+      "count": 24.0,
+      "mean": 623.4583333333334,
+      "std": 52.27766932586922,
+      "min": 539.0,
+      "25%": 576.75,
+      "50%": 622.5,
+      "75%": 667.25,
+      "max": 711.0
+    },
+    "units": {
+      "count": 24.0,
+      "mean": 1615.2083333333333,
+      "std": 129.9926349641684,
+      "min": 1411.0,
+      "25%": 1533.75,
+      "50%": 1581.5,
+      "75%": 1704.75,
+      "max": 1921.0
+    },
+    "active_members": {
+      "count": 24.0,
+      "mean": 579.375,
+      "std": 45.80090420599747,
+      "min": 505.0,
+      "25%": 537.0,
+      "50%": 584.5,
+      "75%": 612.25,
+      "max": 660.0
+    }
+  },
+  "repeat_top": [
+    {
+      "item_name": "whole milk",
+      "buyers": 1786,
+      "repeat_buyers": 459,
+      "repeat_rate_pct": 25.7
+    },
+    {
+      "item_name": "other vegetables",
+      "buyers": 1468,
+      "repeat_buyers": 316,
+      "repeat_rate_pct": 21.5
+    },
+    {
+      "item_name": "rolls/buns",
+      "buyers": 1363,
+      "repeat_buyers": 249,
+      "repeat_rate_pct": 18.3
+    }
+  ],
+  "sql": {
+    "index_item_speedup": 31.3,
+    "index_date_speedup": 45.2,
+    "index_benchmark": "median of 15 runs x 50 queries, in-memory copy",
+    "index_plans": [
+      {
+        "search": "baskets containing 'whole milk'",
+        "plan_with_index": "SEARCH basket_items USING COVERING INDEX idx_basket_items_item (item_id=?) / SCALAR SUBQUERY 1 / SEARCH items USING COVERING INDEX sqlite_autoindex_items_1 (item_name=?)",
+        "plan_without_index": "SCAN basket_items / SCALAR SUBQUERY 1 / SEARCH items USING COVERING INDEX sqlite_autoindex_items_1 (item_name=?)"
+      },
+      {
+        "search": "baskets in March 2015 (date range)",
+        "plan_with_index": "SEARCH transactions USING COVERING INDEX idx_transactions_date (txn_date>? AND txn_date<?)",
+        "plan_without_index": "SCAN transactions USING COVERING INDEX sqlite_autoindex_transactions_1"
+      }
+    ]
+  },
+  "algorithms": {
+    "graph_nodes": 167,
+    "graph_edges": 6260,
+    "graph_density": 0.4516,
+    "graph_build_seconds": 0.041,
+    "graph_pair_updates": 37686,
+    "duplicate_check": {
+      "raw_rows": 38765,
+      "basket_item_lines": 38006,
+      "observed_repeats": 759,
+      "shuffles": 500,
+      "seed": 42,
+      "expected_repeats_mean": 805.5,
+      "expected_repeats_std": 27.2,
+      "z_score": -1.71,
+      "correlation_repeats_vs_popularity": 0.916
+    },
+    "pairs_tested": 412,
+    "pairs_significant": 1,
+    "significant_pairs": [
+      {
+        "item_a": "curd",
+        "item_b": "sausage",
+        "observed": 44,
+        "expected_by_chance": 22.82,
+        "p_value": 5e-05
+      }
+    ],
+    "significance_method": {
+      "n_permutations": 20000,
+      "seed": 42,
+      "pairs_tested": 412,
+      "min_support": 20,
+      "alpha": 0.05,
+      "bonferroni_threshold": 0.00012135922330097088,
+      "smallest_possible_p": 4.999750012499375e-05,
+      "enough_shuffles": true,
+      "p_method": "one-sided empirical permutation p-value, (1 + reached) / (1 + shuffles)"
+    },
+    "hit_rate": {
+      "popularity@1": 0.0891,
+      "popularity@3": 0.1869,
+      "popularity@5": 0.2611,
+      "popularity@10": 0.3974,
+      "confidence@1": 0.081,
+      "confidence@3": 0.1738,
+      "confidence@5": 0.2483,
+      "confidence@10": 0.3782,
+      "lift@1": 0.0202,
+      "lift@3": 0.0634,
+      "lift@5": 0.1059,
+      "lift@10": 0.1856,
+      "random@1": 0.0061,
+      "random@3": 0.0182,
+      "random@5": 0.0303,
+      "random@10": 0.0606
+    },
+    "hit_rate_ci95": {
+      "popularity@1": 0.0103,
+      "popularity@3": 0.014,
+      "popularity@5": 0.0158,
+      "popularity@10": 0.0176,
+      "confidence@1": 0.0098,
+      "confidence@3": 0.0136,
+      "confidence@5": 0.0156,
+      "confidence@10": 0.0175,
+      "lift@1": 0.0051,
+      "lift@3": 0.0088,
+      "lift@5": 0.0111,
+      "lift@10": 0.014,
+      "random@1": 0.0028,
+      "random@3": 0.0048,
+      "random@5": 0.0062,
+      "random@10": 0.0086
+    },
+    "eval_split": {
+      "total_baskets": 14963,
+      "train_baskets": 11960,
+      "test_baskets": 2964,
+      "test_excluded_single_item": 39,
+      "cutoff_date": "2015-07-27"
+    },
+    "eval_paired_confidence_vs_popularity": [
+      {
+        "k": 1,
+        "confidence_minus_popularity": -0.0081,
+        "ci95_low": -0.0134,
+        "ci95_high": -0.0028,
+        "confidence_only_hits": 20,
+        "popularity_only_hits": 44
+      },
+      {
+        "k": 3,
+        "confidence_minus_popularity": -0.0132,
+        "ci95_low": -0.0204,
+        "ci95_high": -0.0059,
+        "confidence_only_hits": 41,
+        "popularity_only_hits": 80
+      },
+      {
+        "k": 5,
+        "confidence_minus_popularity": -0.0128,
+        "ci95_low": -0.0209,
+        "ci95_high": -0.0047,
+        "confidence_only_hits": 56,
+        "popularity_only_hits": 94
+      },
+      {
+        "k": 10,
+        "confidence_minus_popularity": -0.0192,
+        "ci95_low": -0.0297,
+        "ci95_high": -0.0087,
+        "confidence_only_hits": 98,
+        "popularity_only_hits": 155
+      }
+    ],
+    "bench": {
+      "own TopKHeap O(n log k)|10000": 0.0007,
+      "heapq.nlargest O(n log k)|10000": 0.0002,
+      "sorted()[:k] O(n log n)|10000": 0.0013,
+      "own TopKHeap O(n log k)|100000": 0.0072,
+      "heapq.nlargest O(n log k)|100000": 0.0014,
+      "sorted()[:k] O(n log n)|100000": 0.0178,
+      "own TopKHeap O(n log k)|1000000": 0.0715,
+      "heapq.nlargest O(n log k)|1000000": 0.0143,
+      "sorted()[:k] O(n log n)|1000000": 0.3345
+    }
+  },
+  "environment": {
+    "command": "python main.py demo",
+    "python": "3.14.10",
+    "sqlite": "3.50.4",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "machine": "arm64",
+    "packages": {
+      "pandas": "3.1.1",
+      "numpy": "2.5.5",
+      "matplotlib": "3.11.2",
+      "networkx": "3.7",
+      "openpyxl": "3.1.5"
+    },
+    "settings": {
+      "random_seed": 42,
+      "null_model_permutations": 20000,
+      "repeat_check_shuffles": 500,
+      "min_pair_support": 20,
+      "graph_min_edge_weight": 10,
+      "eval_test_fraction": 0.2,
+      "duplicate_policy": "quantity",
+      "date_format": "%d-%m-%Y"
+    }
+  }
+}

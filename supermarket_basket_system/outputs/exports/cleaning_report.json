@@ -1,0 +1,46 @@
+{
+  "rows_loaded": 38765,
+  "rows_missing_value": 0,
+  "rows_invalid_member": 0,
+  "rows_invalid_date": 0,
+  "rows_out_of_range_date": 0,
+  "rows_item_whitespace_fixed": 440,
+  "rows_item_case_fixed": 383,
+  "distinct_items_before": 167,
+  "distinct_items_after": 167,
+  "rows_item_name_changed": 823,
+  "item_name_changes": [
+    [
+      "Instant food products",
+      "instant food products",
+      60
+    ],
+    [
+      "UHT-milk",
+      "uht-milk",
+      323
+    ],
+    [
+      "cream cheese ",
+      "cream cheese",
+      358
+    ],
+    [
+      "roll products ",
+      "roll products",
+      82
+    ]
+  ],
+  "duplicate_rows": 759,
+  "repeated_groups": 732,
+  "duplicate_policy": "quantity",
+  "clean_rows": 38765,
+  "basket_lines": 38006,
+  "baskets": 14963,
+  "members": 3898,
+  "total_units": 38765,
+  "date_min": "2014-01-01",
+  "date_max": "2015-12-30",
+  "near_duplicate_names": [],
+  "rows_rejected": 0
+}

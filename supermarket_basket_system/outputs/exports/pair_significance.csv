@@ -1,0 +1,413 @@
+item_a,item_b,observed,expected_by_chance,std,raw_lift,obs_to_expected,z_score,p_value,significant
+curd,sausage,44,22.82,4.61,1.447,1.928,4.6,5e-05,True
+sausage,yogurt,86,57.18,7.13,1.109,1.504,4.04,0.00015,False
+bottled beer,whole milk,107,77.21,8.12,0.999,1.386,3.67,0.0002,False
+frankfurter,other vegetables,77,50.63,6.72,1.116,1.521,3.92,0.0003,False
+brown bread,canned beer,36,19.93,4.28,1.363,1.806,3.75,0.0003,False
+napkins,pastry,26,12.94,3.49,1.519,2.009,3.75,0.0006,False
+bottled beer,sausage,50,30.69,5.33,1.222,1.629,3.62,0.0006,False
+sausage,whole milk,134,102.23,9.35,0.94,1.311,3.4,0.00075,False
+citrus fruit,specialty chocolate,21,9.66,3.02,1.654,2.174,3.76,0.0009,False
+beverages,sausage,23,11.36,3.29,1.537,2.025,3.54,0.0011,False
+sausage,soda,89,64.34,7.54,1.015,1.383,3.27,0.0012,False
+chewing gum,yogurt,21,11.62,3.26,1.359,1.807,2.88,0.0051,False
+oil,soda,27,16.14,3.84,1.247,1.673,2.83,0.0051,False
+bottled water,sugar,22,12.15,3.38,1.368,1.81,2.91,0.00515,False
+canned beer,white bread,23,12.74,3.47,1.366,1.806,2.95,0.0057,False
+citrus fruit,yogurt,69,50.47,6.74,1.011,1.367,2.75,0.0058,False
+frozen vegetables,sausage,31,19.05,4.2,1.226,1.628,2.84,0.00585,False
+frankfurter,margarine,24,13.84,3.58,1.319,1.734,2.84,0.0063,False
+processed cheese,rolls/buns,22,12.48,3.4,1.316,1.763,2.8,0.00635,False
+chocolate,rolls/buns,42,28.78,5.12,1.082,1.459,2.58,0.0088,False
+beef,newspapers,25,14.99,3.76,1.265,1.668,2.66,0.0093,False
+newspapers,whole milk,84,66.42,7.54,0.914,1.265,2.33,0.0122,False
+beverages,soda,28,18.0,4.09,1.163,1.555,2.45,0.0129,False
+fruit/vegetable juice,rolls/buns,56,41.34,6.08,1.0,1.355,2.41,0.013,False
+beef,margarine,21,12.46,3.46,1.283,1.685,2.47,0.015,False
+brown bread,pork,25,15.82,3.85,1.197,1.58,2.38,0.0161,False
+pastry,sausage,48,34.92,5.66,1.028,1.375,2.31,0.0161,False
+shopping bags,soda,66,50.91,6.72,0.955,1.296,2.25,0.0177,False
+rolls/buns,whole milk,209,182.73,12.15,0.804,1.144,2.16,0.018,False
+butter,margarine,21,12.86,3.5,1.237,1.633,2.32,0.0181,False
+ham,whole milk,41,29.39,5.09,1.014,1.395,2.28,0.0181,False
+root vegetables,shopping bags,50,36.96,5.83,1.009,1.353,2.24,0.0182,False
+beef,brown bread,23,14.49,3.69,1.203,1.587,2.31,0.0192,False
+coffee,frankfurter,22,13.59,3.59,1.232,1.619,2.34,0.0193,False
+frozen vegetables,root vegetables,32,21.85,4.46,1.098,1.464,2.28,0.02,False
+semi-finished bread,whole milk,25,16.39,3.8,1.115,1.526,2.27,0.0204,False
+whole milk,yogurt,167,143.9,10.91,0.823,1.161,2.12,0.0209,False
+specialty chocolate,tropical fruit,20,12.24,3.39,1.235,1.633,2.29,0.0222,False
+domestic eggs,whole milk,79,63.43,7.36,0.901,1.246,2.12,0.0241,False
+pip fruit,rolls/buns,74,59.24,7.24,0.916,1.249,2.04,0.0257,False
+canned beer,yogurt,58,44.66,6.36,0.962,1.299,2.1,0.0262,False
+coffee,domestic eggs,21,13.31,3.57,1.197,1.577,2.15,0.0269,False
+citrus fruit,napkins,21,13.36,3.53,1.194,1.572,2.16,0.0271,False
+curd,whipped/sour cream,25,16.71,3.93,1.135,1.497,2.11,0.028,False
+frozen meals,other vegetables,32,22.62,4.49,1.044,1.415,2.09,0.0281,False
+meat,other vegetables,32,22.71,4.49,1.04,1.409,2.07,0.0292,False
+berries,other vegetables,40,29.42,5.12,1.005,1.36,2.07,0.0304,False
+citrus fruit,whole milk,107,90.23,8.7,0.852,1.186,1.93,0.0325,False
+frankfurter,whole milk,79,64.56,7.44,0.885,1.224,1.94,0.0329,False
+butter,fruit/vegetable juice,21,13.58,3.6,1.171,1.547,2.06,0.0337,False
+red/blush wine,rolls/buns,20,12.92,3.44,1.158,1.548,2.06,0.0348,False
+rolls/buns,shopping bags,71,57.47,7.11,0.906,1.235,1.9,0.0366,False
+pip fruit,whole milk,99,83.48,8.46,0.854,1.186,1.84,0.0393,False
+tropical fruit,yogurt,78,63.96,7.55,0.896,1.219,1.86,0.0398,False
+pork,yogurt,46,35.43,5.67,0.965,1.298,1.87,0.0411,False
+chocolate,pip fruit,20,13.13,3.54,1.155,1.524,1.94,0.0429,False
+meat,root vegetables,20,13.23,3.51,1.141,1.512,1.93,0.0439,False
+bottled beer,fruit/vegetable juice,25,17.44,4.04,1.084,1.433,1.87,0.0464,False
+ice cream,rolls/buns,26,18.51,4.08,1.041,1.405,1.84,0.0481,False
+other vegetables,soda,145,127.07,10.48,0.817,1.141,1.71,0.0505,False
+brown bread,pastry,30,21.93,4.53,1.03,1.368,1.78,0.0518,False
+citrus fruit,frozen vegetables,24,16.8,3.97,1.078,1.428,1.81,0.0526,False
+butter,citrus fruit,29,21.13,4.48,1.036,1.372,1.76,0.0542,False
+shopping bags,whole milk,95,80.99,8.31,0.845,1.173,1.69,0.0558,False
+beef,whole milk,70,58.03,7.14,0.873,1.206,1.68,0.0559,False
+bottled beer,frozen vegetables,21,14.42,3.71,1.106,1.456,1.78,0.0565,False
+margarine,pork,20,13.6,3.57,1.119,1.47,1.79,0.0567,False
+brown bread,frankfurter,23,16.1,3.9,1.082,1.428,1.77,0.057,False
+hard cheese,rolls/buns,25,17.96,4.03,1.033,1.392,1.75,0.0588,False
+bottled beer,butter,25,18.06,4.09,1.047,1.384,1.69,0.0605,False
+onions,whole milk,44,34.84,5.54,0.92,1.263,1.65,0.0608,False
+tropical fruit,uht-milk,23,16.34,3.89,1.061,1.408,1.71,0.0623,False
+detergent,whole milk,21,14.86,3.59,1.031,1.413,1.71,0.0629,False
+canned beer,newspapers,28,20.62,4.38,1.025,1.358,1.68,0.0631,False
+chicken,rolls/buns,43,33.98,5.5,0.937,1.265,1.64,0.0637,False
+rolls/buns,yogurt,117,102.17,9.41,0.828,1.145,1.58,0.0648,False
+other vegetables,whole milk,222,202.02,12.8,0.769,1.099,1.56,0.0648,False
+domestic eggs,newspapers,23,16.36,3.94,1.065,1.406,1.69,0.0651,False
+frozen vegetables,other vegetables,47,37.62,5.8,0.919,1.249,1.62,0.0663,False
+other vegetables,salty snack,33,25.38,4.75,0.962,1.3,1.6,0.0697,False
+oil,other vegetables,27,20.16,4.24,0.992,1.339,1.61,0.0719,False
+pork,whole milk,75,63.42,7.41,0.856,1.183,1.56,0.0724,False
+butter,soda,47,37.93,5.86,0.918,1.239,1.55,0.0751,False
+newspapers,pastry,30,22.72,4.59,0.996,1.321,1.58,0.0753,False
+candy,whole milk,32,24.79,4.61,0.942,1.291,1.56,0.0771,False
+butter,frankfurter,21,15.13,3.75,1.055,1.388,1.57,0.0805,False
+beef,citrus fruit,27,20.34,4.36,1.0,1.328,1.53,0.0823,False
+curd,frankfurter,20,14.43,3.63,1.051,1.386,1.54,0.0843,False
+hamburger meat,whole milk,46,37.6,5.72,0.891,1.223,1.47,0.0861,False
+bottled water,frankfurter,33,25.73,4.89,0.962,1.283,1.49,0.0866,False
+newspapers,root vegetables,38,30.25,5.3,0.938,1.256,1.46,0.0876,False
+dessert,sausage,22,16.09,3.89,1.033,1.367,1.52,0.0886,False
+frankfurter,rolls/buns,55,45.82,6.4,0.885,1.2,1.43,0.0899,False
+other vegetables,specialty bar,25,18.88,4.14,0.98,1.324,1.48,0.0916,False
+other vegetables,shopping bags,74,63.49,7.55,0.851,1.166,1.39,0.0926,False
+root vegetables,waffles,20,14.52,3.7,1.038,1.377,1.48,0.0933,False
+other vegetables,rolls/buns,158,143.26,10.89,0.786,1.103,1.35,0.0958,False
+other vegetables,pork,59,49.68,6.65,0.871,1.188,1.4,0.0962,False
+bottled water,pastry,43,35.12,5.66,0.916,1.224,1.39,0.0975,False
+frozen vegetables,whole milk,57,48.07,6.47,0.861,1.186,1.38,0.0986,False
+butter,newspapers,21,15.54,3.81,1.024,1.351,1.43,0.101,False
+grapes,soda,21,15.68,3.77,1.001,1.339,1.41,0.101,False
+bottled beer,domestic eggs,25,19.06,4.24,0.994,1.311,1.4,0.102,False
+bottled water,domestic eggs,32,25.26,4.87,0.95,1.267,1.38,0.103,False
+bottled beer,newspapers,26,19.98,4.31,0.986,1.302,1.4,0.104,False
+newspapers,shopping bags,27,20.86,4.42,0.975,1.294,1.39,0.104,False
+butter,whole milk,70,60.28,7.22,0.841,1.161,1.35,0.104,False
+frankfurter,pip fruit,27,20.94,4.45,0.974,1.289,1.36,0.107,False
+bottled beer,bottled water,38,30.78,5.33,0.924,1.235,1.35,0.107,False
+margarine,sausage,28,21.84,4.52,0.963,1.282,1.36,0.108,False
+bottled beer,other vegetables,70,60.43,7.33,0.846,1.158,1.31,0.108,False
+waffles,whole milk,39,31.91,5.29,0.892,1.222,1.34,0.109,False
+rolls/buns,salty snack,29,22.88,4.54,0.938,1.268,1.35,0.11,False
+canned beer,frozen vegetables,20,14.88,3.75,1.017,1.344,1.36,0.112,False
+bottled beer,frankfurter,25,19.31,4.23,0.977,1.295,1.34,0.113,False
+cream cheese,root vegetables,24,18.55,4.13,0.974,1.294,1.32,0.117,False
+bottled beer,yogurt,51,43.11,6.22,0.876,1.183,1.27,0.12,False
+domestic eggs,frankfurter,21,15.87,3.87,1.002,1.324,1.33,0.121,False
+sugar,whole milk,37,30.51,5.12,0.884,1.213,1.27,0.121,False
+bottled water,curd,29,23.02,4.66,0.948,1.26,1.28,0.122,False
+fruit/vegetable juice,tropical fruit,32,25.87,4.84,0.928,1.237,1.27,0.122,False
+canned beer,whole milk,90,79.84,8.27,0.812,1.127,1.23,0.123,False
+curd,other vegetables,53,45.16,6.33,0.861,1.174,1.24,0.125,False
+frozen vegetables,rolls/buns,41,34.03,5.58,0.89,1.205,1.25,0.127,False
+other vegetables,white bread,39,32.35,5.37,0.89,1.205,1.24,0.127,False
+canned beer,pork,25,19.63,4.26,0.96,1.274,1.26,0.129,False
+chocolate,sausage,21,16.11,3.91,0.986,1.303,1.25,0.13,False
+shopping bags,yogurt,53,45.29,6.38,0.867,1.17,1.21,0.131,False
+other vegetables,sausage,90,80.06,8.38,0.816,1.124,1.19,0.131,False
+bottled water,chocolate,21,16.18,3.91,0.98,1.298,1.23,0.136,False
+hard cheese,other vegetables,25,19.82,4.25,0.931,1.261,1.22,0.136,False
+salty snack,yogurt,23,18.04,4.06,0.953,1.275,1.22,0.137,False
+other vegetables,pip fruit,74,65.34,7.53,0.826,1.133,1.15,0.137,False
+bottled water,tropical fruit,53,45.57,6.43,0.861,1.163,1.16,0.139,False
+rolls/buns,tropical fruit,91,81.24,8.46,0.816,1.12,1.15,0.139,False
+soda,tropical fruit,81,72.0,7.99,0.823,1.125,1.13,0.144,False
+sausage,white bread,21,16.37,3.91,0.969,1.283,1.19,0.145,False
+canned beer,fruit/vegetable juice,23,18.09,4.16,0.963,1.272,1.18,0.146,False
+fruit/vegetable juice,whole milk,66,58.07,7.09,0.821,1.137,1.12,0.148,False
+coffee,root vegetables,30,24.61,4.78,0.912,1.219,1.13,0.15,False
+pip fruit,yogurt,54,46.76,6.51,0.857,1.155,1.11,0.151,False
+frozen vegetables,pip fruit,20,15.56,3.82,0.973,1.285,1.16,0.152,False
+frozen meals,soda,23,18.24,4.07,0.944,1.261,1.17,0.153,False
+processed cheese,whole milk,22,17.54,3.94,0.917,1.255,1.13,0.156,False
+pastry,whole milk,97,87.75,8.73,0.794,1.105,1.06,0.156,False
+candy,rolls/buns,22,17.55,3.96,0.93,1.254,1.12,0.161,False
+butter,sausage,29,23.89,4.73,0.912,1.214,1.08,0.162,False
+soda,whole milk,174,162.1,11.48,0.758,1.073,1.04,0.162,False
+cat food,whole milk,25,20.39,4.21,0.894,1.226,1.09,0.163,False
+napkins,yogurt,26,21.25,4.35,0.915,1.224,1.09,0.166,False
+grapes,other vegetables,24,19.54,4.19,0.91,1.228,1.07,0.17,False
+beef,whipped/sour cream,21,16.76,3.97,0.946,1.253,1.07,0.171,False
+onions,root vegetables,20,15.88,3.84,0.949,1.259,1.07,0.173,False
+bottled water,sausage,47,40.76,6.09,0.858,1.153,1.03,0.173,False
+newspapers,yogurt,43,37.12,5.79,0.86,1.158,1.01,0.175,False
+margarine,rolls/buns,45,39.09,5.92,0.849,1.151,1.0,0.178,False
+long life bakery product,whole milk,36,30.83,5.18,0.851,1.168,1.0,0.18,False
+curd,soda,42,36.31,5.76,0.858,1.157,0.99,0.181,False
+bottled water,soda,72,64.62,7.6,0.817,1.114,0.97,0.182,False
+citrus fruit,whipped/sour cream,31,26.11,4.93,0.892,1.187,0.99,0.183,False
+white bread,whole milk,47,41.17,5.97,0.829,1.142,0.98,0.185,False
+domestic eggs,rolls/buns,51,45.01,6.3,0.835,1.133,0.95,0.187,False
+pork,rolls/buns,51,44.99,6.35,0.835,1.134,0.95,0.188,False
+canned beer,sausage,37,31.74,5.4,0.873,1.166,0.97,0.19,False
+pip fruit,soda,59,52.52,6.9,0.828,1.123,0.94,0.19,False
+chewing gum,whole milk,25,20.77,4.29,0.879,1.204,0.99,0.191,False
+coffee,shopping bags,21,17.06,4.0,0.933,1.231,0.98,0.193,False
+frozen meals,yogurt,20,16.16,3.9,0.928,1.238,0.98,0.193,False
+bottled beer,pastry,31,26.35,4.9,0.884,1.176,0.95,0.194,False
+rolls/buns,sausage,80,72.64,8.01,0.805,1.101,0.92,0.194,False
+tropical fruit,whole milk,123,114.32,9.72,0.768,1.076,0.89,0.198,False
+brown bread,pip fruit,25,20.81,4.38,0.905,1.201,0.96,0.199,False
+canned beer,rolls/buns,63,56.6,7.08,0.816,1.113,0.9,0.203,False
+soda,specialty chocolate,21,17.34,4.01,0.905,1.211,0.91,0.21,False
+pastry,pip fruit,33,28.45,5.12,0.869,1.16,0.89,0.211,False
+frankfurter,soda,46,40.64,6.09,0.838,1.132,0.88,0.211,False
+bottled beer,brown bread,23,19.2,4.22,0.902,1.198,0.9,0.213,False
+hamburger meat,yogurt,25,21.05,4.41,0.89,1.188,0.9,0.214,False
+newspapers,whipped/sour cream,23,19.21,4.24,0.904,1.197,0.89,0.214,False
+shopping bags,tropical fruit,41,35.97,5.7,0.85,1.14,0.88,0.214,False
+grapes,whole milk,29,24.88,4.69,0.85,1.166,0.88,0.215,False
+frankfurter,pastry,26,21.97,4.49,0.89,1.183,0.9,0.216,False
+margarine,whole milk,61,55.11,6.9,0.801,1.107,0.85,0.217,False
+bottled beer,canned beer,28,23.96,4.72,0.88,1.169,0.86,0.22,False
+pork,soda,45,39.92,5.98,0.835,1.127,0.85,0.22,False
+pastry,soda,61,55.2,7.02,0.812,1.105,0.83,0.221,False
+other vegetables,yogurt,121,112.96,9.87,0.771,1.071,0.82,0.223,False
+citrus fruit,rolls/buns,70,63.99,7.5,0.8,1.094,0.8,0.228,False
+fruit/vegetable juice,sausage,27,23.15,4.66,0.879,1.166,0.83,0.229,False
+frozen vegetables,yogurt,31,26.91,4.95,0.862,1.152,0.83,0.231,False
+hamburger meat,tropical fruit,20,16.68,3.94,0.903,1.199,0.84,0.234,False
+beverages,other vegetables,26,22.29,4.47,0.859,1.166,0.83,0.235,False
+hygiene articles,rolls/buns,20,16.75,3.91,0.887,1.194,0.83,0.235,False
+bottled water,root vegetables,52,46.79,6.54,0.823,1.111,0.8,0.235,False
+flour,whole milk,20,16.82,3.85,0.867,1.189,0.83,0.237,False
+margarine,root vegetables,29,25.12,4.8,0.865,1.154,0.81,0.238,False
+frankfurter,whipped/sour cream,22,18.64,4.17,0.891,1.18,0.8,0.239,False
+meat,whole milk,33,29.06,5.0,0.829,1.136,0.79,0.24,False
+pip fruit,pork,24,20.57,4.41,0.882,1.167,0.78,0.244,False
+margarine,soda,39,34.73,5.65,0.833,1.123,0.76,0.244,False
+other vegetables,specialty chocolate,25,21.59,4.41,0.857,1.158,0.77,0.246,False
+bottled beer,rolls/buns,60,54.75,6.92,0.804,1.096,0.76,0.247,False
+margarine,other vegetables,48,43.31,6.23,0.816,1.108,0.75,0.247,False
+pastry,yogurt,54,49.13,6.62,0.812,1.099,0.74,0.25,False
+brown bread,citrus fruit,26,22.53,4.57,0.869,1.154,0.76,0.251,False
+domestic eggs,tropical fruit,32,28.27,5.09,0.851,1.132,0.73,0.256,False
+chocolate,tropical fruit,21,17.94,4.07,0.878,1.17,0.75,0.259,False
+citrus fruit,frankfurter,26,22.66,4.58,0.866,1.147,0.73,0.26,False
+tropical fruit,whipped/sour cream,37,33.05,5.54,0.835,1.12,0.71,0.263,False
+cream cheese,tropical fruit,21,18.04,4.13,0.875,1.164,0.72,0.266,False
+long life bakery product,rolls/buns,25,21.89,4.41,0.848,1.142,0.7,0.269,False
+brown bread,rolls/buns,50,45.68,6.4,0.807,1.095,0.67,0.27,False
+hamburger meat,other vegetables,33,29.43,5.19,0.827,1.121,0.69,0.273,False
+frankfurter,root vegetables,33,29.42,5.21,0.84,1.122,0.69,0.274,False
+oil,whole milk,29,25.75,4.74,0.823,1.126,0.69,0.274,False
+bottled beer,tropical fruit,38,34.28,5.61,0.827,1.109,0.66,0.275,False
+pork,shopping bags,23,20.0,4.32,0.871,1.15,0.69,0.276,False
+root vegetables,soda,79,73.88,8.1,0.782,1.069,0.63,0.28,False
+soda,whipped/sour cream,51,46.87,6.48,0.803,1.088,0.64,0.283,False
+curd,whole milk,62,57.64,7.03,0.779,1.076,0.62,0.286,False
+bottled water,butter,27,24.03,4.68,0.844,1.124,0.64,0.29,False
+other vegetables,uht-milk,32,28.77,5.05,0.819,1.112,0.64,0.292,False
+rolls/buns,soda,121,115.13,9.89,0.757,1.051,0.59,0.294,False
+frankfurter,shopping bags,23,20.35,4.37,0.855,1.13,0.61,0.3,False
+chocolate,whole milk,44,40.5,5.93,0.789,1.086,0.59,0.301,False
+coffee,pastry,21,18.49,4.19,0.858,1.136,0.6,0.306,False
+ice cream,whole milk,29,26.18,4.75,0.809,1.108,0.59,0.309,False
+canned beer,shopping bags,28,25.14,4.85,0.838,1.114,0.59,0.311,False
+root vegetables,whipped/sour cream,37,33.86,5.61,0.813,1.093,0.56,0.311,False
+hygiene articles,other vegetables,21,18.56,4.11,0.839,1.131,0.59,0.313,False
+hard cheese,whole milk,28,25.34,4.71,0.806,1.105,0.56,0.316,False
+bottled water,citrus fruit,39,35.97,5.7,0.808,1.084,0.53,0.319,False
+root vegetables,sausage,50,46.57,6.53,0.796,1.074,0.52,0.319,False
+coffee,soda,37,34.05,5.52,0.806,1.086,0.53,0.321,False
+butter,pastry,23,20.57,4.4,0.844,1.118,0.55,0.323,False
+rolls/buns,white bread,32,29.25,5.12,0.81,1.094,0.54,0.323,False
+other vegetables,whipped/sour cream,62,58.43,7.11,0.776,1.061,0.5,0.326,False
+hygiene articles,whole milk,26,23.6,4.58,0.803,1.102,0.52,0.327,False
+domestic eggs,other vegetables,53,49.65,6.61,0.782,1.067,0.51,0.328,False
+fruit/vegetable juice,pip fruit,21,18.84,4.16,0.841,1.114,0.52,0.33,False
+other vegetables,tropical fruit,94,89.72,8.81,0.759,1.048,0.49,0.33,False
+butter,root vegetables,30,27.47,5.02,0.818,1.092,0.5,0.334,False
+pastry,tropical fruit,42,39.03,6.02,0.801,1.076,0.49,0.336,False
+chicken,whole milk,51,47.84,6.41,0.774,1.066,0.49,0.337,False
+pastry,root vegetables,43,40.02,6.04,0.799,1.074,0.49,0.338,False
+curd,tropical fruit,28,25.57,4.87,0.82,1.095,0.5,0.339,False
+bottled water,whole milk,107,102.79,9.35,0.746,1.041,0.45,0.341,False
+hamburger meat,rolls/buns,29,26.64,4.89,0.806,1.089,0.48,0.342,False
+fruit/vegetable juice,pastry,22,19.86,4.31,0.836,1.108,0.5,0.344,False
+citrus fruit,tropical fruit,43,40.17,6.03,0.798,1.07,0.47,0.345,False
+domestic eggs,shopping bags,22,19.94,4.32,0.833,1.104,0.48,0.346,False
+sausage,whipped/sour cream,32,29.61,5.16,0.811,1.081,0.46,0.347,False
+other vegetables,sliced cheese,21,19.03,4.15,0.819,1.103,0.47,0.352,False
+canned beer,tropical fruit,38,35.51,5.68,0.799,1.07,0.44,0.357,False
+butter milk,soda,21,19.1,4.2,0.822,1.099,0.45,0.359,False
+napkins,other vegetables,32,29.76,5.19,0.792,1.075,0.43,0.359,False
+newspapers,other vegetables,55,52.15,6.85,0.774,1.055,0.42,0.36,False
+brown bread,soda,43,40.45,6.06,0.787,1.063,0.42,0.361,False
+root vegetables,tropical fruit,55,52.21,6.88,0.78,1.053,0.41,0.361,False
+coffee,whole milk,57,54.2,6.85,0.763,1.052,0.41,0.364,False
+oil,rolls/buns,20,18.22,4.06,0.815,1.098,0.44,0.366,False
+cream cheese,whole milk,43,40.57,5.9,0.769,1.06,0.41,0.366,False
+whipped/sour cream,yogurt,44,41.64,6.13,0.783,1.057,0.39,0.371,False
+brown bread,whole milk,67,64.3,7.45,0.754,1.042,0.36,0.376,False
+domestic eggs,sausage,27,25.16,4.79,0.806,1.073,0.39,0.378,False
+pip fruit,shopping bags,28,26.2,4.94,0.802,1.069,0.36,0.386,False
+chicken,soda,32,30.12,5.16,0.79,1.063,0.36,0.388,False
+rolls/buns,root vegetables,86,83.23,8.54,0.751,1.033,0.32,0.388,False
+frankfurter,yogurt,38,36.12,5.77,0.783,1.052,0.33,0.395,False
+curd,yogurt,34,32.22,5.43,0.786,1.055,0.33,0.398,False
+frozen meals,rolls/buns,22,20.5,4.3,0.797,1.073,0.35,0.399,False
+pip fruit,root vegetables,40,38.11,5.93,0.783,1.05,0.32,0.399,False
+bottled beer,root vegetables,37,35.21,5.69,0.784,1.051,0.32,0.4,False
+pastry,pork,23,21.56,4.48,0.801,1.067,0.32,0.408,False
+curd,pip fruit,20,18.68,4.19,0.809,1.071,0.31,0.409,False
+brown bread,sausage,27,25.52,4.9,0.795,1.058,0.3,0.409,False
+rolls/buns,waffles,24,22.6,4.55,0.788,1.062,0.31,0.41,False
+curd,pastry,21,19.68,4.3,0.806,1.067,0.31,0.412,False
+hamburger meat,soda,25,23.62,4.65,0.787,1.059,0.3,0.412,False
+bottled water,coffee,23,21.64,4.46,0.801,1.063,0.3,0.412,False
+chocolate,yogurt,24,22.64,4.58,0.792,1.06,0.3,0.414,False
+margarine,pastry,20,18.79,4.22,0.802,1.064,0.29,0.417,False
+cream cheese,yogurt,24,22.72,4.59,0.789,1.057,0.28,0.418,False
+onions,rolls/buns,26,24.73,4.76,0.78,1.051,0.27,0.423,False
+butter,shopping bags,20,18.92,4.2,0.798,1.057,0.26,0.43,False
+citrus fruit,coffee,20,18.95,4.21,0.796,1.056,0.25,0.432,False
+dessert,rolls/buns,30,28.78,5.07,0.773,1.042,0.24,0.433,False
+citrus fruit,pastry,32,30.77,5.3,0.778,1.04,0.23,0.435,False
+domestic eggs,root vegetables,30,28.87,5.13,0.777,1.039,0.22,0.44,False
+uht-milk,whole milk,38,36.82,5.68,0.752,1.032,0.21,0.443,False
+margarine,yogurt,32,30.85,5.33,0.773,1.037,0.22,0.444,False
+bottled water,chicken,20,19.07,4.24,0.79,1.049,0.22,0.444,False
+other vegetables,waffles,26,24.99,4.75,0.769,1.041,0.21,0.446,False
+specialty bar,whole milk,25,24.06,4.56,0.757,1.039,0.21,0.45,False
+citrus fruit,other vegetables,72,70.71,7.85,0.742,1.018,0.16,0.455,False
+rolls/buns,uht-milk,27,26.08,4.88,0.767,1.035,0.19,0.456,False
+ham,other vegetables,24,23.14,4.59,0.768,1.037,0.19,0.456,False
+bottled water,other vegetables,82,80.61,8.38,0.74,1.017,0.17,0.456,False
+pip fruit,whipped/sour cream,25,24.17,4.67,0.779,1.034,0.18,0.46,False
+coffee,yogurt,31,30.26,5.26,0.763,1.025,0.14,0.469,False
+misc. beverages,rolls/buns,20,19.3,4.15,0.77,1.036,0.17,0.472,False
+salty snack,soda,21,20.32,4.29,0.77,1.033,0.16,0.472,False
+newspapers,sausage,27,26.32,4.95,0.769,1.026,0.14,0.475,False
+canned beer,pastry,28,27.31,5.05,0.771,1.025,0.14,0.476,False
+sausage,tropical fruit,46,45.27,6.39,0.752,1.016,0.11,0.476,False
+long life bakery product,soda,20,19.45,4.23,0.769,1.028,0.13,0.484,False
+beef,yogurt,33,32.48,5.4,0.756,1.016,0.1,0.485,False
+bottled water,newspapers,27,26.52,4.96,0.764,1.018,0.1,0.487,False
+fruit/vegetable juice,root vegetables,27,26.57,4.97,0.762,1.016,0.09,0.495,False
+beverages,whole milk,29,28.59,4.98,0.74,1.014,0.08,0.495,False
+fruit/vegetable juice,yogurt,33,32.63,5.47,0.755,1.011,0.07,0.495,False
+butter,rolls/buns,43,42.68,6.14,0.742,1.007,0.05,0.501,False
+chicken,yogurt,27,26.71,4.93,0.754,1.011,0.06,0.506,False
+curd,rolls/buns,41,40.88,6.03,0.74,1.003,0.02,0.514,False
+cream cheese,other vegetables,32,31.86,5.35,0.74,1.004,0.03,0.516,False
+frozen meals,whole milk,29,28.91,5.05,0.732,1.003,0.02,0.518,False
+berries,yogurt,21,20.89,4.37,0.75,1.005,0.03,0.52,False
+onions,soda,22,21.97,4.47,0.748,1.001,0.01,0.534,False
+canned beer,frankfurter,20,20.04,4.34,0.755,0.998,-0.01,0.534,False
+canned beer,whipped/sour cream,23,23.07,4.66,0.75,0.997,-0.01,0.537,False
+bottled water,yogurt,57,57.41,7.15,0.731,0.993,-0.06,0.542,False
+frozen vegetables,soda,30,30.25,5.22,0.737,0.992,-0.05,0.549,False
+chicken,tropical fruit,21,21.25,4.45,0.743,0.988,-0.06,0.556,False
+citrus fruit,soda,56,56.82,7.11,0.725,0.986,-0.12,0.569,False
+chocolate,soda,25,25.5,4.84,0.729,0.98,-0.1,0.571,False
+citrus fruit,fruit/vegetable juice,20,20.42,4.38,0.74,0.979,-0.1,0.571,False
+butter,yogurt,33,33.66,5.51,0.729,0.98,-0.12,0.575,False
+dessert,other vegetables,31,31.81,5.3,0.719,0.975,-0.15,0.589,False
+meat,rolls/buns,20,20.59,4.3,0.721,0.971,-0.14,0.591,False
+cream cheese,rolls/buns,28,28.8,5.1,0.719,0.972,-0.16,0.591,False
+brown bread,yogurt,35,35.94,5.69,0.724,0.974,-0.17,0.591,False
+root vegetables,yogurt,64,65.6,7.67,0.716,0.976,-0.21,0.601,False
+pip fruit,sausage,32,33.14,5.54,0.722,0.966,-0.21,0.604,False
+napkins,rolls/buns,26,26.95,4.89,0.714,0.965,-0.19,0.607,False
+napkins,soda,23,23.95,4.67,0.716,0.96,-0.2,0.614,False
+bottled water,margarine,21,21.96,4.53,0.718,0.956,-0.21,0.616,False
+fruit/vegetable juice,other vegetables,44,45.52,6.39,0.708,0.967,-0.24,0.617,False
+coffee,tropical fruit,23,24.07,4.73,0.718,0.956,-0.23,0.619,False
+citrus fruit,shopping bags,27,28.36,5.1,0.714,0.952,-0.27,0.633,False
+beef,root vegetables,25,26.49,4.98,0.707,0.944,-0.3,0.647,False
+newspapers,tropical fruit,28,29.53,5.18,0.71,0.948,-0.3,0.648,False
+domestic eggs,soda,38,39.89,6.01,0.705,0.953,-0.32,0.648,False
+newspapers,rolls/buns,45,47.1,6.45,0.703,0.955,-0.33,0.653,False
+berries,rolls/buns,25,26.59,4.9,0.697,0.94,-0.33,0.653,False
+canned beer,other vegetables,60,62.57,7.37,0.7,0.959,-0.35,0.653,False
+berries,soda,22,23.55,4.62,0.695,0.934,-0.33,0.659,False
+bottled water,rolls/buns,70,72.84,8.02,0.701,0.961,-0.35,0.659,False
+coffee,sausage,20,21.53,4.48,0.701,0.929,-0.34,0.666,False
+napkins,whole milk,36,38.11,5.78,0.689,0.945,-0.37,0.666,False
+soda,yogurt,87,90.64,8.85,0.697,0.96,-0.41,0.675,False
+domestic eggs,pastry,20,21.69,4.48,0.697,0.922,-0.38,0.681,False
+canned beer,pip fruit,24,25.88,4.91,0.697,0.927,-0.38,0.682,False
+coffee,rolls/buns,36,38.37,5.87,0.692,0.938,-0.4,0.682,False
+root vegetables,whole milk,113,117.36,9.88,0.687,0.963,-0.44,0.686,False
+bottled beer,citrus fruit,25,27.05,5.01,0.694,0.924,-0.41,0.687,False
+bottled water,shopping bags,30,32.34,5.44,0.694,0.928,-0.43,0.689,False
+pastry,rolls/buns,59,62.38,7.41,0.693,0.946,-0.46,0.693,False
+bottled beer,pip fruit,23,25.03,4.81,0.692,0.919,-0.42,0.696,False
+pork,sausage,23,25.13,4.81,0.687,0.915,-0.44,0.703,False
+canned beer,soda,47,50.32,6.65,0.689,0.934,-0.5,0.712,False
+bottled beer,shopping bags,22,24.26,4.74,0.682,0.907,-0.48,0.714,False
+citrus fruit,pork,20,22.16,4.53,0.678,0.903,-0.48,0.714,False
+sliced cheese,whole milk,22,24.21,4.58,0.663,0.909,-0.48,0.72,False
+pastry,whipped/sour cream,23,25.42,4.81,0.68,0.905,-0.5,0.722,False
+bottled water,whipped/sour cream,27,29.69,5.26,0.68,0.91,-0.51,0.724,False
+beef,other vegetables,42,45.43,6.32,0.677,0.924,-0.54,0.729,False
+margarine,tropical fruit,22,24.51,4.74,0.674,0.898,-0.53,0.732,False
+bottled water,brown bread,23,25.61,4.87,0.673,0.898,-0.54,0.733,False
+coffee,other vegetables,39,42.4,6.15,0.675,0.92,-0.55,0.733,False
+pork,root vegetables,26,28.88,5.15,0.673,0.9,-0.56,0.738,False
+sausage,shopping bags,29,32.08,5.45,0.675,0.904,-0.57,0.738,False
+bottled water,pip fruit,30,33.29,5.49,0.674,0.901,-0.6,0.751,False
+berries,whole milk,34,37.47,5.7,0.66,0.907,-0.61,0.754,False
+soda,white bread,23,25.97,4.89,0.66,0.886,-0.61,0.758,False
+salty snack,whole milk,29,32.31,5.31,0.654,0.898,-0.62,0.76,False
+butter,other vegetables,43,47.22,6.38,0.668,0.911,-0.66,0.767,False
+brown bread,other vegetables,46,50.39,6.63,0.669,0.913,-0.66,0.769,False
+whipped/sour cream,whole milk,69,74.48,8.05,0.668,0.926,-0.68,0.771,False
+bottled beer,soda,44,48.6,6.57,0.668,0.905,-0.7,0.779,False
+beef,bottled water,20,23.2,4.63,0.649,0.862,-0.69,0.785,False
+chocolate,other vegetables,28,31.75,5.35,0.65,0.882,-0.7,0.787,False
+dessert,soda,22,25.5,4.81,0.642,0.863,-0.73,0.794,False
+cream cheese,soda,22,25.55,4.82,0.64,0.861,-0.74,0.795,False
+frankfurter,sausage,22,25.61,4.89,0.645,0.859,-0.74,0.799,False
+chicken,other vegetables,33,37.42,5.79,0.648,0.882,-0.76,0.799,False
+dessert,whole milk,36,40.48,5.91,0.646,0.889,-0.76,0.801,False
+butter,tropical fruit,23,26.77,4.95,0.644,0.859,-0.76,0.804,False
+domestic eggs,yogurt,31,35.48,5.68,0.65,0.874,-0.79,0.809,False
+fruit/vegetable juice,soda,32,36.59,5.74,0.647,0.874,-0.8,0.811,False
+onions,other vegetables,23,27.35,4.95,0.622,0.841,-0.88,0.835,False
+curd,root vegetables,22,26.31,4.92,0.627,0.836,-0.88,0.835,False
+bottled water,pork,21,25.32,4.81,0.624,0.829,-0.9,0.844,False
+canned beer,root vegetables,31,36.34,5.72,0.635,0.853,-0.93,0.847,False
+canned beer,citrus fruit,23,27.94,5.13,0.617,0.823,-0.96,0.855,False
+butter milk,whole milk,25,30.27,5.17,0.602,0.826,-1.02,0.87,False
+pip fruit,tropical fruit,31,37.03,5.88,0.623,0.837,-1.03,0.87,False
+pork,tropical fruit,23,28.2,5.07,0.612,0.816,-1.02,0.873,False
+newspapers,soda,35,41.8,6.18,0.619,0.837,-1.1,0.884,False
+rolls/buns,whipped/sour cream,44,52.8,6.89,0.612,0.833,-1.28,0.914,False
+brown bread,tropical fruit,22,28.52,5.16,0.577,0.771,-1.26,0.917,False
+misc. beverages,whole milk,21,27.17,4.85,0.563,0.773,-1.27,0.921,False
+citrus fruit,root vegetables,33,41.11,6.15,0.597,0.803,-1.32,0.922,False
+other vegetables,root vegetables,79,92.06,9.03,0.622,0.858,-1.45,0.935,False
+citrus fruit,pip fruit,22,29.28,5.23,0.564,0.751,-1.39,0.939,False
+pastry,shopping bags,20,27.69,5.08,0.543,0.722,-1.51,0.953,False
+specialty chocolate,whole milk,20,27.53,4.91,0.53,0.726,-1.54,0.954,False
+beef,soda,27,36.62,5.79,0.547,0.737,-1.66,0.965,False
+frankfurter,tropical fruit,20,28.7,5.11,0.522,0.697,-1.7,0.968,False
+other vegetables,pastry,55,68.94,7.74,0.582,0.798,-1.8,0.972,False
+brown bread,root vegetables,20,29.3,5.21,0.511,0.682,-1.78,0.976,False
+bottled water,canned beer,22,31.87,5.39,0.516,0.69,-1.83,0.977,False
+beef,rolls/buns,24,41.26,6.09,0.429,0.582,-2.84,0.999,False

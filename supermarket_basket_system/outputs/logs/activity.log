@@ -1,0 +1,61 @@
+2026-11-30 11:53:45 | INFO    | load_dataset file=Supermarket_dataset_PAI.csv rows=38765 baskets=14963 rejected=0
+2026-11-30 11:53:45 | INFO    | export_cleaned_dataset files=4
+2026-11-30 11:53:45 | INFO    | export_database_records rows=38006
+2026-11-30 11:54:00 | INFO    | generate_charts count=8
+2026-11-30 11:54:00 | INFO    | build_dashboard file=dashboard.html
+2026-11-30 11:54:01 | INFO    | demo_complete
+2026-11-30 11:54:37 | INFO    | load_dataset file=Supermarket_dataset_PAI.csv rows=38765 baskets=14963 rejected=0
+2026-11-30 11:54:37 | INFO    | export_cleaned_dataset files=4
+2026-11-30 11:54:37 | INFO    | export_database_records rows=38006
+2026-11-30 11:54:54 | INFO    | generate_charts count=8
+2026-11-30 11:54:54 | INFO    | build_dashboard file=dashboard.html
+2026-11-30 11:54:55 | INFO    | demo_complete
+2026-11-30 11:55:26 | INFO    | load_dataset file=Supermarket_dataset_PAI.csv rows=38765 baskets=14963 rejected=0
+2026-11-30 11:55:26 | INFO    | export_cleaned_dataset files=4
+2026-11-30 11:55:26 | INFO    | export_database_records rows=38006
+2026-11-30 11:55:42 | INFO    | generate_charts count=8
+2026-11-30 11:55:42 | INFO    | build_dashboard file=dashboard.html
+2026-11-30 11:55:43 | INFO    | demo_complete
+2026-11-30 19:29:57 | INFO    | load_dataset file=Supermarket_dataset_PAI.csv rows=38765 baskets=14963 rejected=0
+2026-11-30 19:29:57 | INFO    | export_cleaned_dataset files=4
+2026-11-30 19:29:58 | INFO    | export_database_records rows=38006
+2026-11-30 19:30:12 | INFO    | generate_charts count=8
+2026-11-30 19:30:12 | INFO    | build_dashboard file=dashboard.html
+2026-11-30 19:30:13 | INFO    | demo_complete
+2026-12-09 17:39:34 | INFO    | generate_charts count=8
+2026-12-09 17:39:34 | INFO    | build_dashboard file=dashboard.html
+2026-12-09 17:40:47 | INFO    | generate_charts count=8
+2026-12-09 20:05:50 | INFO    | load_dataset file=Supermarket_dataset_PAI.csv rows=38765 baskets=14963 rejected=0
+2026-12-09 20:05:50 | INFO    | export_cleaned_dataset files=5
+2026-12-09 20:05:51 | INFO    | export_database_records rows=38006
+2026-12-09 20:06:12 | INFO    | generate_charts count=8
+2026-12-09 20:06:12 | INFO    | build_dashboard file=dashboard.html
+2026-12-09 20:06:13 | INFO    | demo_complete
+2026-12-11 11:11:15 | INFO    | load_dataset file=Supermarket_dataset_PAI.csv rows=38765 baskets=14963 rejected=0
+2026-12-11 11:14:37 | INFO    | filter_baskets criteria=item,min_size,month,year matches=34
+2026-12-11 11:18:21 | INFO    | sql_query rows=10 sql=SELECT a.item_name AS item_a, b.item_name AS item_b, COUNT(*) AS baskets_together FROM basket_items x JOIN basket_items
+2026-12-11 11:19:01 | ERROR   | sql_console Query rejected or failed: not authorized
+2026-12-11 11:29:44 | INFO    | load_dataset file=Supermarket_dataset_PAI.csv rows=38765 baskets=14963 rejected=0
+2026-12-11 11:34:54 | INFO    | load_dataset file=Supermarket_dataset_PAI.csv rows=38765 baskets=14963 rejected=0
+2026-12-11 11:37:14 | INFO    | filter_baskets criteria=item,min_size,month,year matches=34
+2026-12-11 11:38:42 | INFO    | sql_query rows=10 sql=SELECT a.item_name AS item_a, b.item_name AS item_b, COUNT(*) AS baskets_together FROM basket_items x JOIN basket_items
+2026-12-11 11:39:34 | ERROR   | sql_console Query rejected or failed: not authorized
+2026-12-11 11:46:55 | ERROR   | invalid_input 'Select an option' -> 'o': Option must be a whole number, got 'o'.
+2026-12-11 11:48:14 | INFO    | add_basket member=990001 date=2016-01-15 items=2
+2026-12-11 11:48:55 | INFO    | add_item_to_basket transaction=14964 item=soda quantity=3
+2026-12-11 11:49:49 | INFO    | update_basket_date transaction=14964 new_date=2016-01-20
+2026-12-11 11:50:22 | INFO    | delete_basket transaction=14964
+2026-12-11 11:52:22 | INFO    | analytics report=overview
+2026-12-11 11:52:25 | INFO    | analytics report=top_items
+2026-12-11 11:52:27 | INFO    | analytics report=also_bought
+2026-12-11 11:55:27 | INFO    | algorithm name=recommend
+2026-12-11 11:55:57 | INFO    | algorithm name=shortest_path_bfs
+2026-12-11 11:56:30 | ERROR   | shortest_path_bfs Item 'packaged fruit/vegetable' is not in the co-occurrence graph.
+2026-12-11 11:57:25 | INFO    | algorithm name=recommend
+2026-12-11 11:57:34 | INFO    | algorithm name=shortest_path_bfs
+2026-12-11 11:58:10 | INFO    | algorithm name=top_k_heap
+2026-12-11 11:59:57 | ERROR   | invalid_input 'Select an option' -> 'abc': Option must be a whole number, got 'abc'.
+2026-12-11 12:00:01 | ERROR   | invalid_input 'Select an option' -> '42': Option must be at most 11.
+2026-12-11 12:00:20 | ERROR   | invalid_input '  Member number' -> 'not-a-number': Member number must be a whole number, got 'not-a-number'.
+2026-12-11 12:00:24 | ERROR   | invalid_input '  Member number' -> '-5': Member number must be positive.
+2026-12-11 12:00:29 | INFO    | filter_baskets criteria=member_id matches=4
